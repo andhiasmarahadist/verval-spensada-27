@@ -115,7 +115,7 @@
       }
     });
 
-    if (!GAS_WEB_APP_URL || GAS_WEB_APP_URL === "https://script.google.com/macros/s/AKfycbz7KQqCskrtwrVrz812z21B8Qe8Utaufgb5Q-gpM7vhMaD2_i8n55g8nCSgU3spHNmFQQ/exec") {
+    if (!GAS_WEB_APP_URL || !GAS_WEB_APP_URL.startsWith("https://script.google.com/")) {
       loader.classList.add('hidden');
       notice.style.display = 'flex';
     } else {
